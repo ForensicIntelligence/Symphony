@@ -12,7 +12,7 @@ Three original four-part MOD tunes play through the built-in speaker of a stock 
 
 ## Watch
 
-The walkthrough starts with the cold-boot beep. Hear *Copper Kite* as a full mix, then hear each of its four instruments on its own. The captions explain what the 6502 is doing as you listen. [Download the 1080p film](https://github.com/ForensicIntelligence/Symphony/releases/download/v0.5.1/Symphony-0.5.1-Walkthrough-1080p.mp4) · [Watch on YouTube](https://youtu.be/5tDe4BXi2Aw)
+The walkthrough starts with the cold-boot beep. Hear *Copper Kite* as a full mix, then hear each of its four instruments on its own. The captions explain what the 6502 is doing as you listen. [Watch on YouTube](https://youtu.be/5tDe4BXi2Aw)
 
 ## Build and verify
 
