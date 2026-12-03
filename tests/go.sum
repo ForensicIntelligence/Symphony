@@ -1,0 +1,8 @@
+github.com/ivanizag/iz6502 v1.5.0 h1:hWNfjuZHbSjBZr1lzlFNgF6O1gCI/1NIHaQwa+W2+cQ=
+github.com/ivanizag/iz6502 v1.5.0/go.mod h1:h4gbw3IK6WCYawi00kBhQ4ACeQkGWgqbUeAgDaQpy6s=
+github.com/ivanizag/izapple2 v0.0.0-20261104114818-9d8aafa596bb h1:qADdNFTg8Fj3D649MlqiGte2B8axYmHdVipmrNYsUFk=
+github.com/ivanizag/izapple2 v0.0.0-20261104114818-9d8aafa596bb/go.mod h1:oewweqILR0TD4iGbmJoiXGJ3FXCpw5+pE19W1/yPt/Y=
+github.com/koron-go/z80 v0.10.3-0.20260914063009-9bb8326ec1f5 h1:uTWWAFrwcnh0fg759P3zidnhb4JLQKWu+6sa6nVMKPY=
+github.com/koron-go/z80 v0.10.3-0.20260914063009-9bb8326ec1f5/go.mod h1:kD1eb/awF8uNfDBxwVJfw1W/d9SJrw7QCAdya5Ig2Hc=
+golang.org/x/exp v0.0.0-20250620022241-b7579e27df2b h1:M2rDM6z3Fhozi9O7NWsxAkg/yqS/lQJ6PmkyIV3YP+o=
+golang.org/x/exp v0.0.0-20250620022241-b7579e27df2b/go.mod h1:3//PLf8L/X+8b4vuAfHzxeRUl04Adcb341+IGKfnqS8=
